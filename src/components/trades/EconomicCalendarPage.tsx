@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { AlertTriangle, CalendarDays, RefreshCw } from "lucide-react";
+import { AlertTriangle, CalendarDays, ChevronRight, RefreshCw } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { BottomNav } from "@/components/trades/BottomNav";
 import { TopBar } from "@/components/trades/TopBar";
@@ -102,9 +102,11 @@ export function EconomicCalendarPage() {
           <div className="flex flex-wrap items-center gap-2">
             <Link
               to="/calendar"
-              className="rounded-xl border border-border/60 bg-card/50 px-3 py-2 text-xs font-semibold text-muted-foreground hover:text-foreground"
+              className="inline-flex h-9 items-center gap-2 rounded-xl border border-primary/25 bg-primary/10 px-3.5 text-xs font-semibold text-primary transition-colors hover:border-primary/40 hover:bg-primary/15"
             >
-              Kalender trade
+              <CalendarDays className="h-4 w-4" />
+              Buka Kalender Trade
+              <ChevronRight className="h-3.5 w-3.5" />
             </Link>
             <Button variant="outline" size="sm" onClick={() => void loadEvents(true)} disabled={refreshing}>
               <RefreshCw className={`mr-1.5 h-3.5 w-3.5 ${refreshing ? "animate-spin" : ""}`} />

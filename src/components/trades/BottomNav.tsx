@@ -12,8 +12,8 @@ function triggerHaptic() {
 
 export function BottomNav({ onNewTrade }: { onNewTrade?: () => void }) {
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-border/60 bg-card/85 backdrop-blur-xl">
-      <div className="mx-auto flex w-full max-w-6xl items-end justify-between gap-2 px-4 pb-[env(safe-area-inset-bottom)] sm:px-6">
+    <nav className="fixed bottom-[calc(env(safe-area-inset-bottom)+12px)] left-1/2 z-40 w-[calc(100%-32px)] max-w-md -translate-x-1/2 rounded-2xl border border-border/60 bg-card/85 shadow-[0_16px_40px_-16px_rgba(0,0,0,0.55)] backdrop-blur-xl sm:w-[calc(100%-48px)] sm:max-w-2xl">
+      <div className="flex w-full items-end justify-between gap-2 px-3">
         <Link
           to="/reports"
           onClick={triggerHaptic}
